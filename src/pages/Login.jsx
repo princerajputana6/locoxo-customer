@@ -82,7 +82,7 @@ const Login = () => {
       const { data } = await axios.post(backendUrl + '/api/user/otp/send', { phone })
       if (data.success) {
         setOtpSent(true)
-        toast.success(data.dev ? 'Dev mode — use OTP 123456' : 'OTP sent to your phone')
+        toast.success(data.dev ? 'Dev mode — use OTP 123456' : 'OTP sent on WhatsApp')
       } else toast.error(data.message)
     } catch (error) {
       toast.error(error.message)

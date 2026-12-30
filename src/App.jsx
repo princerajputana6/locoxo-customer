@@ -5,6 +5,7 @@ import Footer from './components/Footer'
 import SearchBar from './components/SearchBar'
 import PromoStrip from './components/PromoStrip'
 import Loader from './components/Loader'
+import ScrollToTop from './components/ScrollToTop'
 import { ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 
@@ -39,6 +40,7 @@ const FAQ = lazy(() => import('./pages/FAQ'))
 const App = () => {
   return (
     <div>
+      <ScrollToTop />
       <ToastContainer />
       <PromoStrip />
       <Navbar />
